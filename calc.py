@@ -1,2 +1,3 @@
 def divide(a: float, b: float) -> float:
-    return a / b
+    result = a / b
+    return int(result)
